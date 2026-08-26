@@ -1,49 +1,186 @@
+```html
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ruihan Liu | Personal Page</title>
-  <meta name="description" content="Ruihan Liu personal webpage with contact email." />
+
+  <title>Ruihan Liu</title>
+  <meta
+    name="description"
+    content="Academic homepage of Ruihan Liu, PhD student working on robot learning and reinforcement learning."
+  />
+
   <style>
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      max-width: 720px;
+      max-width: 760px;
       margin: 56px auto;
-      padding: 0 16px;
+      padding: 0 20px;
       line-height: 1.65;
+      color: #222;
+      background: #fff;
     }
-    h1 { margin: 0 0 8px; font-size: 30px; }
-    p { margin: 8px 0; }
-    a { color: inherit; }
-    .muted { color: #666; font-size: 14px; }
-    .card {
-      border: 1px solid #e6e6e6;
-      border-radius: 12px;
-      padding: 16px;
+
+    header {
+      margin-bottom: 36px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 32px;
+      font-weight: 600;
+    }
+
+    h2 {
+      margin-top: 34px;
+      margin-bottom: 12px;
+      padding-bottom: 4px;
+      font-size: 19px;
+      font-weight: 600;
+      border-bottom: 1px solid #ddd;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    a {
+      color: #315a8c;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .position {
+      margin: 0;
+      color: #444;
+    }
+
+    .links {
+      margin-top: 10px;
+    }
+
+    .publication {
+      margin-bottom: 14px;
+    }
+
+    .research-item {
+      margin-bottom: 14px;
+    }
+
+    .award-list {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 14px;
+      border-top: 1px solid #eee;
+      color: #777;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        margin: 32px auto;
+        padding: 0 18px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
     }
   </style>
 </head>
-<body>
-  <main class="card">
-    <header>
-      <h1>Ruihan Liu</h1>
-      <p>
-        Email:
-        <a href="mailto:220320508@stu.hit.edu.cn">220320508@stu.hit.edu.cn</a>
-      </p>
-      <p class="muted">
-        This is a public personal webpage displaying my name and email.
-      </p>
-    </header>
 
-    <footer class="muted">
-      © <span id="year"></span> Ruihan Liu
-    </footer>
+<body>
+  <header>
+    <h1>Ruihan Liu</h1>
+
+    <p class="position">
+      PhD Student<br />
+      [School / Department], [University]
+    </p>
+
+    <p class="links">
+      <a href="mailto:220320508@stu.hit.edu.cn">Email</a>
+      <!-- Add links when available:
+      · <a href="YOUR_CV_LINK">CV</a>
+      · <a href="YOUR_GOOGLE_SCHOLAR_LINK">Google Scholar</a>
+      · <a href="YOUR_GITHUB_LINK">GitHub</a>
+      -->
+    </p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>About</h2>
+
+      <p>
+        I am a PhD student at [University], advised by Prof. [Advisor Name].
+        I received my B.Eng. in Automation from Harbin Institute of Technology
+        in 2026.
+      </p>
+
+      <p>
+        I am currently interested in robot learning, reinforcement learning,
+        and vision-language-action models.
+      </p>
+    </section>
+
+
+    <section>
+      <h2>Publications</h2>
+
+      <div class="publication">
+        [1] Author A, <strong>Ruihan Liu</strong>, Author C.
+        “Paper Title.”
+        <em>Conference / Journal</em>, Year.
+        <!-- Add links if available:
+        [<a href="PAPER_LINK">Paper</a>]
+        [<a href="CODE_LINK">Code</a>]
+        -->
+      </div>
+    </section>
+
+
+    <section>
+      <h2>Previous Research</h2>
+
+      <div class="research-item">
+        <strong>Low-Dimensional Noise-Space RL Fine-tuning for VLA Models</strong>
+        <p>
+          During my undergraduate studies, I explored online reinforcement
+          learning for VLA models through low-dimensional control in the
+          diffusion noise space. This work formed my undergraduate thesis.
+        </p>
+      </div>
+    </section>
+
+
+    <section>
+      <h2>Honors &amp; Awards</h2>
+
+      <ul class="award-list">
+        <li>[Award / Scholarship], [Institution], [Year]</li>
+        <li>[Competition Award], [Competition Name], [Year]</li>
+      </ul>
+    </section>
+
   </main>
+
+  <footer>
+    © <span id="year"></span> Ruihan Liu
+  </footer>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
+```
