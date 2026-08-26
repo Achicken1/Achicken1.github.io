@@ -1,5 +1,4 @@
-```html
-<!doctype html>
+html = """<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -8,22 +7,34 @@
   <title>Ruihan Liu</title>
   <meta
     name="description"
-    content="Academic homepage of Ruihan Liu, PhD student working on robot learning and reinforcement learning."
+    content="Academic homepage of Ruihan Liu, Ph.D. student in AI at The Hong Kong University of Science and Technology (Guangzhou)."
   />
 
   <style>
+    :root {
+      --text: #222;
+      --muted: #666;
+      --line: #ddd;
+      --link: #315a8c;
+      --page-width: 760px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      max-width: 760px;
+      max-width: var(--page-width);
       margin: 56px auto;
       padding: 0 20px;
       line-height: 1.65;
-      color: #222;
+      color: var(--text);
       background: #fff;
     }
 
     header {
-      margin-bottom: 36px;
+      margin-bottom: 38px;
     }
 
     h1 {
@@ -38,15 +49,21 @@
       padding-bottom: 4px;
       font-size: 19px;
       font-weight: 600;
-      border-bottom: 1px solid #ddd;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h3 {
+      margin: 18px 0 4px;
+      font-size: 16px;
+      font-weight: 600;
     }
 
     p {
-      margin: 8px 0;
+      margin: 7px 0;
     }
 
     a {
-      color: #315a8c;
+      color: var(--link);
       text-decoration: none;
     }
 
@@ -63,17 +80,28 @@
       margin-top: 10px;
     }
 
-    .publication {
-      margin-bottom: 14px;
-    }
-
+    .publication,
     .research-item {
-      margin-bottom: 14px;
+      margin-bottom: 18px;
     }
 
-    .award-list {
-      margin: 0;
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    .simple-list {
+      margin: 8px 0;
       padding-left: 20px;
+    }
+
+    .simple-list li {
+      margin: 4px 0;
+    }
+
+    .skills p {
+      margin: 4px 0;
     }
 
     footer {
@@ -102,76 +130,96 @@
     <h1>Ruihan Liu</h1>
 
     <p class="position">
-      PhD Student<br />
-      [School / Department], [University]
+      Ph.D. Student in AI<br />
+      The Hong Kong University of Science and Technology (Guangzhou)
     </p>
 
     <p class="links">
       <a href="mailto:220320508@stu.hit.edu.cn">Email</a>
-      <!-- Add links when available:
-      · <a href="YOUR_CV_LINK">CV</a>
-      · <a href="YOUR_GOOGLE_SCHOLAR_LINK">Google Scholar</a>
-      · <a href="YOUR_GITHUB_LINK">GitHub</a>
+      <!-- After adding a CV file to the same repository, you can enable:
+      · <a href="cv.pdf">CV</a>
       -->
     </p>
   </header>
 
   <main>
-
     <section>
       <h2>About</h2>
 
       <p>
-        I am a PhD student at [University], advised by Prof. [Advisor Name].
-        I received my B.Eng. in Automation from Harbin Institute of Technology
-        in 2026.
+        I am a Ph.D. student in AI at The Hong Kong University of Science and Technology
+        (Guangzhou). I received my B.Eng. in Automation from Harbin Institute of Technology
+        (Shenzhen) in 2026.
       </p>
 
       <p>
-        I am currently interested in robot learning, reinforcement learning,
-        and vision-language-action models.
+        I am currently interested in embodied AI, vision-language-action (VLA) models,
+        and reinforcement learning.
       </p>
     </section>
-
 
     <section>
       <h2>Publications</h2>
 
       <div class="publication">
-        [1] Author A, <strong>Ruihan Liu</strong>, Author C.
-        “Paper Title.”
-        <em>Conference / Journal</em>, Year.
-        <!-- Add links if available:
-        [<a href="PAPER_LINK">Paper</a>]
-        [<a href="CODE_LINK">Code</a>]
-        -->
+        <strong>Ruihan Liu</strong><sup>†</sup>, Xiaoyi Wu<sup>†</sup>,
+        Xijun Chen, Liang Hu<sup>*</sup>, and Yunjiang Lou.
+        “4D-ROLLS: 4D Radar Occupancy Learning via LiDAR Supervision.”
+        <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>,
+        2025.
+        [<a href="https://arxiv.org/abs/2505.13905">arXiv</a>]
+        <div class="meta">† Equal contribution. * Corresponding author.</div>
       </div>
     </section>
 
-
     <section>
-      <h2>Previous Research</h2>
+      <h2>Research</h2>
 
       <div class="research-item">
-        <strong>Low-Dimensional Noise-Space RL Fine-tuning for VLA Models</strong>
+        <h3>
+          Low-Dimensional Noise-Space RL Fine-tuning for VLA Models
+          <span class="meta"> · Oct. 2025 – Mar. 2026</span>
+        </h3>
+
         <p>
-          During my undergraduate studies, I explored online reinforcement
-          learning for VLA models through low-dimensional control in the
-          diffusion noise space. This work formed my undergraduate thesis.
+          Studied online RL fine-tuning for VLA models by optimizing low-dimensional
+          latent variables in the diffusion noise space while keeping the base policy frozen.
+          Implemented fixed random mapping and energy calibration, and evaluated the method
+          in simulation on LIBERO-10 and MetaWorld. This work formed my undergraduate thesis.
+        </p>
+      </div>
+
+      <div class="research-item">
+        <h3>
+          4D-ROLLS: 4D Radar Occupancy Learning via LiDAR Supervision
+          <span class="meta"> · Sept. 2024 – Mar. 2025</span>
+        </h3>
+
+        <p>
+          Studied 4D radar occupancy learning with LiDAR supervision to reduce reliance on
+          manually annotated radar data. Developed a cross-modal training pipeline using
+          LiDAR-derived pseudo-occupancy labels and geometry-aware processing for sparse radar
+          point clouds, and conducted experiments on radar occupancy prediction and downstream
+          semantic perception. This work was published at IROS 2025.
         </p>
       </div>
     </section>
 
-
     <section>
       <h2>Honors &amp; Awards</h2>
 
-      <ul class="award-list">
-        <li>[Award / Scholarship], [Institution], [Year]</li>
-        <li>[Competition Award], [Competition Name], [Year]</li>
+      <ul class="simple-list">
+        <li>Second Prize, RoboMaster University Championship, 2024</li>
+        <li>Second Prize, RoboMaster University Championship, 2023</li>
       </ul>
     </section>
 
+    <section class="skills">
+      <h2>Skills</h2>
+
+      <p><strong>Programming:</strong> Python, C/C++</p>
+      <p><strong>Tools &amp; Frameworks:</strong> PyTorch, JAX, ROS 2, Linux, Git, LaTeX</p>
+    </section>
   </main>
 
   <footer>
@@ -183,4 +231,10 @@
   </script>
 </body>
 </html>
-```
+"""
+
+path = "/mnt/data/index.html"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(html)
+
+print(path)
